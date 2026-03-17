@@ -11,7 +11,7 @@ const File = sequelize.define("File", {
   path: DataTypes.STRING,
 });
 
-// Relations
+
 User.hasMany(File);
 File.belongsTo(User);
 
